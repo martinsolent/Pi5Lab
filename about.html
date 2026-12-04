@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Pi 5 Lab</title>
+<meta name="description" content="A short walkthrough of Pi 5 Lab, a beginner guide to building projects with the Raspberry Pi 5.">
+<style>
+:root{--bg:#0d1117;--panel:#161b22;--line:#30363d;--text:#e6edf3;--muted:#9aa4af;--accent:#e0457b;--mono:ui-monospace,"JetBrains Mono",Menlo,Consolas,monospace;--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:900px;margin:0 auto;padding:36px 20px 64px}
+header{display:flex;align-items:center;gap:14px;margin-bottom:28px}
+.logo{width:48px;height:48px;flex:none}
+header h1{margin:0;font-family:var(--mono);font-size:22px;letter-spacing:.16em}
+header p{margin:2px 0 0;font-family:var(--mono);font-size:11px;letter-spacing:.28em;color:var(--muted);text-transform:uppercase}
+h2{font-size:26px;line-height:1.25;margin:0 0 10px}
+.lead{font-size:18px;color:var(--muted);margin:0 0 24px;max-width:46em}
+.video{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000}
+video{display:block;width:100%;height:auto}
+.note{font-size:13px;color:var(--muted);margin:8px 2px 0}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:30px 0}
+.link{display:block;text-decoration:none;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;transition:border-color .15s}
+.link:hover,.link:focus-visible{border-color:var(--accent);outline:none}
+.link b{display:block;font-family:var(--mono);font-size:13px;letter-spacing:.12em;color:var(--accent);margin-bottom:4px}
+.link span{display:block;font-size:16px;font-weight:600;margin-bottom:2px}
+.link small{color:var(--muted);font-size:14px}
+.link.primary{background:var(--accent);border-color:var(--accent)}
+.link.primary b,.link.primary small{color:#fff}
+.link.primary small{opacity:.9}
+h3{font-family:var(--mono);font-size:13px;letter-spacing:.14em;color:var(--muted);margin:34px 0 10px;font-weight:600}
+ul.what{margin:0;padding-left:20px}
+ul.what li{margin:6px 0}
+details{margin-top:30px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 18px}
+summary{cursor:pointer;font-family:var(--mono);font-size:13px;letter-spacing:.1em}
+details p{margin:12px 0 0;color:var(--muted)}
+footer{margin-top:40px;font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <svg class="logo" viewBox="0 0 52 52" aria-hidden="true">
+      <rect x="8" y="8" width="36" height="36" rx="7" fill="#e0457b"/>
+      <g stroke="#e0457b" stroke-width="3" stroke-linecap="round"><path d="M16 2v5M26 2v5M36 2v5M16 45v5M26 45v5M36 45v5M2 16h5M2 26h5M2 36h5M45 16h5M45 26h5M45 36h5"/></g>
+      <text x="26" y="32" text-anchor="middle" font-family="monospace" font-weight="700" font-size="16" fill="#fff">π5</text>
+    </svg>
+    <div><h1>PI 5 LAB</h1><p>Explore · Wire · Code</p></div>
+  </header>
+
+  <h2>A beginner's guide to building with the Raspberry Pi 5</h2>
+  <p class="lead">Pi 5 Lab takes you from "what is all this stuff on the board?" to wiring up and coding your first projects. Watch the short walkthrough below to see how it works, then jump in.</p>
+
+  <div class="video">
+    <video controls preload="metadata" poster="poster.jpg" aria-describedby="vnote">
+      <source src="promo.mp4" type="video/mp4">
+      <track kind="captions" src="promo.vtt" srclang="en" label="English" default>
+      Your browser can't play this video. You can <a href="promo.mp4">download it instead</a>.
+    </video>
+  </div>
+  <p class="note" id="vnote">About 1 minute 20 seconds, with a narrator and captions.</p>
+
+  <div class="links">
+    <a class="link primary" href="index.html">
+      <b>OPEN</b><span>Pi 5 Lab</span><small>Start the lessons</small>
+    </a>
+    <a class="link" href="https://github.com/martinsolent/pi_5_lab_explore_wire_code#readme">
+      <b>READ</b><span>The README</span><small>What's inside and how to use it</small>
+    </a>
+  </div>
+
+  <h3>WHAT YOU GET</h3>
+  <ul class="what">
+    <li>A 3D Raspberry Pi 5 you can spin round, with every part explained when you tap it.</li>
+    <li>Twelve short lessons, from blinking an LED to measuring distance and taking a photo.</li>
+    <li>Breadboard wiring diagrams, so you can see where each wire goes.</li>
+    <li>Python code for every project, with a simulator to preview what it does before you try it on your Pi.</li>
+    <li>A GPIO pinout and a parts list to look things up as you go.</li>
+  </ul>
+
+  <details>
+    <summary>READ THE NARRATION</summary>
+    <p>This is Pi 5 Lab, a hands-on guide for anyone who has just unboxed a Raspberry Pi 5. You don't need any experience. Just the board and a bit of curiosity.</p>
+    <p>Start with the board itself. Drag to spin it round, and tap any part to find out what it does. This is the processor. And this small chip, the RP1, looks after the pins and the ports.</p>
+    <p>Along the top edge is the GPIO header. Forty pins where your own circuits plug in. Tap it, and the app tells you what it's for.</p>
+    <p>There are twelve short lessons, from blinking an LED to measuring distance and taking a photo with the camera. Pick one from the row underneath.</p>
+    <p>Each lesson begins with the idea, a list of the parts you'll need, and a warning wherever something could go wrong.</p>
+    <p>The wiring tab shows exactly where everything goes on the breadboard. Tap any hole to see which others it's connected to.</p>
+    <p>Below that is the code. Press run to watch a simulation of what the program does. Then copy it into Thonny on your Pi, and try it for real.</p>
+    <p>Tick a lesson off when you've finished it, and the progress bar keeps count. The pinout and parts pages are always there when you need to look something up.</p>
+    <p>That's Pi 5 Lab. Open the app, pick a lesson, and build something.</p>
+  </details>
+
+  <footer>Pi 5 Lab · Explore · Wire · Code</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,89 @@
+WEBVTT
+
+1
+00:00:02.297 --> 00:00:07.614
+This is Pi 5 Lab, a hands-on guide for anyone who has just unboxed a Raspberry Pi 5.
+
+2
+00:00:07.614 --> 00:00:09.513
+You don't need any experience.
+
+3
+00:00:09.513 --> 00:00:11.918
+Just the board and a bit of curiosity.
+
+4
+00:00:12.623 --> 00:00:14.259
+Start with the board itself.
+
+5
+00:00:14.259 --> 00:00:18.057
+Drag to spin it round, and tap any part to find out what it does.
+
+6
+00:00:18.057 --> 00:00:19.342
+This is the processor.
+
+7
+00:00:19.342 --> 00:00:23.140
+And this small chip, the RP1, looks after the pins and the ports.
+
+8
+00:00:23.841 --> 00:00:26.078
+Along the top edge is the GPIO header.
+
+9
+00:00:26.078 --> 00:00:28.610
+Forty pins where your own circuits plug in.
+
+10
+00:00:28.610 --> 00:00:31.201
+Tap it, and the app tells you what it's for.
+
+11
+00:00:32.711 --> 00:00:38.832
+There are twelve short lessons, from blinking an LED to measuring distance and taking a photo with the camera.
+
+12
+00:00:38.832 --> 00:00:40.668
+Pick one from the row underneath.
+
+13
+00:00:41.367 --> 00:00:47.404
+Each lesson begins with the idea, a list of the parts you'll need, and a warning wherever something could go wrong.
+
+14
+00:00:48.105 --> 00:00:51.883
+The wiring tab shows exactly where everything goes on the breadboard.
+
+15
+00:00:51.883 --> 00:00:54.676
+Tap any hole to see which others it's connected to.
+
+16
+00:00:55.374 --> 00:00:56.681
+Below that is the code.
+
+17
+00:00:56.681 --> 00:00:59.921
+Press run to watch a simulation of what the program does.
+
+18
+00:00:59.921 --> 00:01:03.161
+Then copy it into Thonny on your Pi, and try it for real.
+
+19
+00:01:03.859 --> 00:01:07.719
+Tick a lesson off when you've finished it, and the progress bar keeps count.
+
+20
+00:01:07.719 --> 00:01:11.731
+The pinout and parts pages are always there when you need to look something up.
+
+21
+00:01:12.431 --> 00:01:13.402
+That's Pi 5 Lab.
+
+22
+00:01:13.402 --> 00:01:16.378
+Open the app, pick a lesson, and build something.
