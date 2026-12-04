@@ -1,5 +1,7 @@
 # Pi 5 Lab: Explore · Wire · Code
 
+![Pi 5 Lab showing the 3D Raspberry Pi 5 board next to the Blink an LED lesson and its breadboard wiring diagram](screenshot.png)
+
 Pi 5 Lab is a hands-on guide for people who have just picked up a Raspberry Pi 5 and want to start building things with it. You don't need any electronics or programming experience. It's one page, and you work through it from top to bottom.
 
 ## What you'll find
